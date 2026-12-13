@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<availabilityRequest>
+  <product id="P001" quantity="5" />
+  <product id="P002" quantity="1" />
+  <product id="P003" quantity="5" />
+</availabilityRequest>

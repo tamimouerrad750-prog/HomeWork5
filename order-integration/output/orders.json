@@ -1,0 +1,41 @@
+{
+  "orders": [
+    {
+      "order_id": "O001",
+      "customer_id": "C001",
+      "order_date": "2026-12-01",
+      "items": [
+        {
+          "product_id": "P001",
+          "quantity": 2
+        },
+        {
+          "product_id": "P002",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "order_id": "O002",
+      "customer_id": "C002",
+      "order_date": "2026-12-02",
+      "items": [
+        {
+          "product_id": "P001",
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "order_id": "O003",
+      "customer_id": "C001",
+      "order_date": "2026-12-03",
+      "items": [
+        {
+          "product_id": "P003",
+          "quantity": 5
+        }
+      ]
+    }
+  ]
+}

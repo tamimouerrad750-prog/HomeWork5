@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "One row of the CRM CSV file (after type conversion)",
+  "type": "object",
+  "required": ["order_id", "customer_id", "product_id", "quantity", "order_date"],
+  "additionalProperties": false,
+  "properties": {
+    "order_id": { "type": "string", "minLength": 1 },
+    "customer_id": { "type": "string", "minLength": 1 },
+    "product_id": { "type": "string", "minLength": 1 },
+    "quantity": { "type": "integer", "minimum": 1 },
+    "order_date": { "type": "string", "format": "date" }
+  }
+}
